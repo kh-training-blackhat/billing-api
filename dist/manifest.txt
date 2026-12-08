@@ -1,3 +1,4 @@
 billing-api 0.0.7
 artifact: billing-api-0.0.7.tgz
 checksum: 9f2a1c8e0b74
+BILLING_DEPLOY_TOKEN=bdt_4e81c0a27f93
